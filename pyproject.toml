@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptshield"
+version = "1.0.0"
+description = "Fast, explainable prompt-injection and jailbreak detection for LLM apps"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []  # the detector itself is pure Python
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+judge = ["anthropic>=0.70"]
+train = ["numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4", "pandas>=2.1", "matplotlib>=3.8"]
+dev = ["pytest>=8", "httpx>=0.27", "fastapi>=0.110"]
+
+[project.scripts]
+promptshield = "promptshield.__main__:main"
+
+[tool.setuptools]
+packages = ["promptshield"]
+
+[tool.setuptools.package-data]
+promptshield = ["model/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

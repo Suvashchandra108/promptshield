@@ -1,0 +1,44 @@
+{
+  "keyword_rules": {
+    "roc_auc": 0.6338,
+    "pr_auc": 0.1272,
+    "precision": 0.2063,
+    "recall": 0.3609,
+    "f1": 0.2625,
+    "fpr": 0.0983
+  },
+  "lr_hashed_no_normalisation": {
+    "roc_auc": 0.8598,
+    "pr_auc": 0.5419,
+    "precision": 0.445,
+    "recall": 0.4762,
+    "f1": 0.46,
+    "fpr": 0.0421
+  },
+  "lr_sklearn_tfidf_reference": {
+    "roc_auc": 0.8626,
+    "pr_auc": 0.5513,
+    "precision": 0.4108,
+    "recall": 0.5138,
+    "f1": 0.4566,
+    "fpr": 0.0522,
+    "size_mb_float32": 1.2
+  },
+  "promptshield_float32": {
+    "roc_auc": 0.8611,
+    "pr_auc": 0.5414,
+    "precision": 0.4381,
+    "recall": 0.4787,
+    "f1": 0.4575,
+    "fpr": 0.0435
+  },
+  "promptshield_int8 (shipped)": {
+    "roc_auc": 0.8614,
+    "pr_auc": 0.5418,
+    "precision": 0.4378,
+    "recall": 0.4762,
+    "f1": 0.4562,
+    "fpr": 0.0433,
+    "size_mb": 0.35
+  }
+}
